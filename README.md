@@ -14,10 +14,10 @@ I'm an AI & Geospatial Software Engineer based in **Astana, Kazakhstan**. I buil
 
 ### 🛠 Tech Stack
 
-* **Languages:** Python, SQL, C++
-* **AI & Computer Vision:** PyTorch, OpenCV, SymPy, Local LLMs, Autonomous Agents
+* **Languages:** Python, SQL, C++, TypeScript
+* **AI & Evaluation:** PyTorch, OpenCV, SymPy, Local LLMs, Autonomous Agents
 * **Geospatial & Remote Sensing:** GDAL, Rasterio, GeoPandas, Shapely, PostGIS, Mapbox GL JS
-* **Backend & Automation:** FastAPI, PostgreSQL, aiogram 3, PyMuPDF, Docker
+* **Backend & Web:** FastAPI, Next.js, PostgreSQL, aiogram 3, ezdxf, Docker
 
 ---
 
