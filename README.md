@@ -6,7 +6,8 @@ I'm an AI & Geospatial Software Engineer based in **Astana, Kazakhstan**. I buil
 
 ### 🚀 Featured Open-Source Projects
 
-* **[BREAKPOINT GeoSpatial Engine](https://github.com/MeraFound/breakpoint)** — Satellite-powered geospatial & geotechnical auditing engine combining NASA/ESA multi-sensor data (Landsat, Sentinel, InSAR, EMIT) and 14-factor AI site selection for pre-construction risk assessment.
+**[Terra (v1 Beta)](https://github.com/MeraFound/terraV1)** — Early open-source beta of Terra, evolved from **BREAKPOINT** into a full-scale subsurface spatial intelligence OS. Combines geological/cadastral pipelines (`SoilGrids`, `OpenLandMap`, `OneGeology`), borehole modeling, CAD export, and an engineering AI copilot.
+* **[BREAKPOINT GeoSpatial Engine](https://github.com/MeraFound/breakpoint)** — **NASA Space Apps Challenge 2026 Global Nominee.** Satellite-powered geospatial & geotechnical auditing engine combining NASA/ESA multi-sensor data (Landsat, Sentinel, InSAR, EMIT) and 14-factor AI site selection.
 * **[Conspector](https://github.com/MeraFound/conspector)** — Automated Telegram bot built with `aiogram 3` that converts typed text and PDFs into realistic handwritten notebook pages and solves math equations with pencil-styled plots.
 
 ---
